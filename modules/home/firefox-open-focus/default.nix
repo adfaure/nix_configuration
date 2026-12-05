@@ -38,7 +38,7 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = [
-      pkgs.firefox
+      # pkgs.firefox
       firefoxOpenFocus
     ];
 

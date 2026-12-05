@@ -24,6 +24,7 @@ in {
 
     programs.firefox = {
       enable = true;
+      configPath = "${config.xdg.configHome}/mozilla/firefox";
       profiles.default = {
         settings."toolkit.legacyUserProfileCustomizations.stylesheets" = true;
         userChrome = ''
@@ -99,22 +100,17 @@ in {
       flameshot # Screenshot
 
       # Photo
-      darktable
+      # darktable
+      inputs.self.packages."${system}".darktable-ai
 
       # Messaging
-      # discord
       vesktop
 
       telegram-desktop
       element-desktop
 
-      # Dev / productivity
-      # unstable.super-productivity
-
       lazygit
       meld
-      # inputs.nixos-unstable.legacyPackages.x86_64-linux.obsidian
-      # jetbrains.pycharm-oss
     ];
   };
 }

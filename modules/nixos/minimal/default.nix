@@ -87,7 +87,6 @@ in {
     '';
 
     nixpkgs.config = {
-      pulseaudio = true;
       allowUnfree = true;
       # firefox.enableBrowserpass = true;
       firefox.nativeMessagingHosts = true;

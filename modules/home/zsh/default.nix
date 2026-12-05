@@ -93,6 +93,7 @@ in {
     programs.fzf = {
       enable = true;
       enableZshIntegration = true;
+      historyWidget.command = "";
     };
 
     home.packages = with pkgs; [

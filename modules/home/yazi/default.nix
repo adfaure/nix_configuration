@@ -7,6 +7,7 @@ in {
 
   config = lib.mkIf cfg.enable {
     programs.yazi = {
+      shellWrapperName = "y";
       enable = true;
     };
 
