@@ -39,11 +39,11 @@ buildNpmPackage rec {
   src = fetchFromGitHub {
     owner = "hughhowey";
     repo = "neo";
-    rev = "v1.6.1";
-    sha256 = "sha256-5gCNYTC8lnfNnbwmJln3hdrW7jaG7suMnNgAHt4Urso=";
+    rev = "v2.0.0";
+    sha256 = "sha256-kFnRkzJCtaADcgU3pgNKf5CV21uJvhNpNt4uzZgcjT8=";
   };
 
-  npmDepsHash = "sha256-Z9MB8PR3xfYiVk8uB2TrtzxLW/JFnco9VMkBJ6lvVQE=="; # you will get an error about mismatching hash the first time. Just copy the hash here
+  npmDepsHash = "sha256-XrZeIXvZZB875PXt1n28uMOpAAYGe12MjRbHVKP4nVY="; # you will get an error about mismatching hash the first time. Just copy the hash here
 
   # Useful for debugging, just run "nix-shell" and then "electron ."
   nativeBuildInputs = [
