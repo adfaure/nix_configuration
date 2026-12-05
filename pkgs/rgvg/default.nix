@@ -3,6 +3,7 @@
   stdenv,
   fetchFromGitHub,
   rustPlatform,
+  ...
 }:
 rustPlatform.buildRustPackage rec {
   pname = "cgvg.rs";

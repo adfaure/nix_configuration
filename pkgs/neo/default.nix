@@ -7,6 +7,7 @@
   electron,
   makeDesktopItem,
   copyDesktopItems,
+  ...
 }:
 
 let

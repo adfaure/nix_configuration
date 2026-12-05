@@ -37,7 +37,7 @@ in {
       uid = 1000;
     };
 
-    home-manager.useGlobalPkgs = true;
+    home-manager.useGlobalPkgs = false; # true;
     home-manager.useUserPackages = true;
     # Lucky me only one kind of system for now
     home-manager.extraSpecialArgs = {

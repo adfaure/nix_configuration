@@ -1,4 +1,4 @@
-{lib, ...}: {
+{lib, inputs, ...}: {
   config,
   pkgs,
   ...
@@ -95,7 +95,11 @@ in {
       pavucontrol
 
       libreoffice
-      zotero
+      # zotero
+
+      # TODO: version of 26.11 has problem (js error). pulling this one
+      # untill it has been update.
+      inputs.nixos-unstable.legacyPackages.x86_64-linux.obsidian
 
       pinentry-qt
     ];

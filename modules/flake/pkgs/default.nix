@@ -10,7 +10,7 @@
   }: {
     packages =
       lib.mapPackages
-      (p: pkgs.callPackage p {})
+      (p: pkgs.callPackage p { inherit inputs; })
       ../../../pkgs;
   };
 }

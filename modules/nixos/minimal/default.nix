@@ -77,7 +77,7 @@ in {
       mtr.enable = true;
       # Whether interactive shells should show which Nix package (if any)
       # provides a missing command.
-      command-not-found.enable = true;
+      command-not-found.enable = false;
       nm-applet.enable = true;
     };
 

@@ -1,4 +1,4 @@
-{lib, ...}: {
+{lib, inputs, ...}: {
   config,
   pkgs,
   ...
@@ -57,6 +57,8 @@ in {
       package = pkgs.vscode.fhsWithPackages (ps: with ps; [rustup zlib openssl.dev pkg-config]);
     };
 
+    # programs.obsidian.enable = true;
+
     home.packages = with pkgs; [
       # Texteditors / IDE
       # myVscode
@@ -111,8 +113,8 @@ in {
 
       lazygit
       meld
-      obsidian
-      #jetbrains.pycharm-oss
+      # inputs.nixos-unstable.legacyPackages.x86_64-linux.obsidian
+      # jetbrains.pycharm-oss
     ];
   };
 }
