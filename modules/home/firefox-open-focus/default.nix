@@ -38,9 +38,27 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = [
-      # pkgs.firefox
       firefoxOpenFocus
     ];
+
+    programs.browserpass = {
+      enable = true;
+      browsers = ["firefox"];
+    };
+
+    programs.firefox = {
+      enable = true;
+      configPath = "${config.xdg.configHome}/mozilla/firefox";
+      profiles.default = {
+        settings."toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+        userChrome = ''
+          /* Tabs are displayed in the tree-style sidebar. */
+          #TabsToolbar {
+            visibility: collapse !important;
+          }
+        '';
+      };
+    };
 
     xdg.mimeApps.enable = true;
 
