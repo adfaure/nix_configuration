@@ -58,6 +58,9 @@
         nixpkgs = {
           config = {
             allowUnfree = true;
+            permittedInsecurePackages = [
+              "hakuneko-6.1.7"
+            ];
           };
           overlays = [
             # self.overlays.default

@@ -9,6 +9,7 @@
   bash,
   testers,
   resticprofile,
+  ...
 }:
 buildGoModule (finalAttrs: {
   pname = "resticprofile";

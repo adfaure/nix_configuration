@@ -1,14 +1,14 @@
 {
   pkgs,
   stdenv,
-  fetchurl,
   perl,
+  ...
 }:
 stdenv.mkDerivation rec {
   pname = "cgvg";
   version = "1.6.3";
 
-  src = fetchurl {
+  src = builtins.fetchurl {
     url = "http://uzix.org/cgvg/cgvg-${version}.tar.gz";
     sha256 = "sha256-2Hn1QavMmIhBqNhvDAeB3tbnBJimPJvv3VK69GSaEvM=";
   };
